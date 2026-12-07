@@ -28,8 +28,8 @@
         <coverage.branch.minimum>0.60</coverage.branch.minimum>
         <!-- SonarCloud lit le rapport de couverture JaCoCo -->
         <sonar.host.url>https://sonarcloud.io</sonar.host.url>
-        <sonar.organization>samado03</sonar.organization>
-        <sonar.projectKey>Samado03_securetask</sonar.projectKey>
+        <sonar.organization>houcemeddineameur-a11y</sonar.organization>
+        <sonar.projectKey>houcemeddineameur-a11y_securetask</sonar.projectKey>
         <sonar.coverage.jacoco.xmlReportPaths>${project.build.directory}/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
     </properties>
 

@@ -14,7 +14,7 @@
 #
 # Secrets GitHub nécessaires (Settings > Secrets and variables > Actions) :
 #   SONAR_TOKEN (organisation et clé du projet SonarCloud : dans pom.xml),
-#   NVD_API_KEY, DOCKERHUB_USERNAME, DOCKERHUB_TOKEN aaaaaaaaaa
+#   NVD_API_KEY, DOCKERHUB_USERNAME, DOCKERHUB_TOKEN
 # =====================================================================
 name: DevSecOps Pipeline
 
