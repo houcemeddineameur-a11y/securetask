@@ -7,3 +7,12 @@ target/
 .DS_Store
 # Secrets locaux : ne jamais versionner
 .env
+
+# Réglages Docker Compose propres à une machine (ex. changement de port)
+docker-compose.override.yml
+# Variantes locales de .env (seul .env.example est versionné)
+.env.*
+!.env.example
+# Rapports générés localement (scans ZAP, Trivy, Gitleaks)
+zap/
+*.sarif
