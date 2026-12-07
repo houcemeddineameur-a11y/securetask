@@ -139,7 +139,7 @@ securetask/
 | Tool | Why | Where to get it | Check the installation |
 |---|---|---|---|
 | **Git** (with Git Bash on Windows) | version the code and send it to GitHub | git-scm.com | `git --version` |
-| **Java 25** (Temurin JDK) | compile and run the API | adoptium.net | `java -version` shows 25 |
+| **Java 21** (Temurin JDK) | compile and run the API | adoptium.net | `java -version` shows 21 |
 | **Maven 3.9** | build the project and run the tests | maven.apache.org (or bundled with IntelliJ) | `mvn -v` |
 | **Docker Desktop** | run the containers | docker.com | `docker --version` then `docker compose version` |
 | **VS Code** or IntelliJ | read and edit the code | – | – |

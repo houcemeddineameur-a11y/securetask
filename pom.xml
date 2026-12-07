@@ -19,7 +19,7 @@
     <description>SecureTask API - projet final DevSecOps (API REST sécurisée de gestion de tâches)</description>
 
     <properties>
-        <java.version>25</java.version>
+        <java.version>21</java.version>
         <springdoc.version>3.2.1</springdoc.version>
         <jacoco.version>0.8.16</jacoco.version>
         <dependency-check.version>13.0.0</dependency-check.version>
@@ -166,7 +166,7 @@
                 </executions>
             </plugin>
 
-            <!-- SBOM (Software Bill of Materials) au format CycloneDX : le parent Spring Boot 3.5 configure
+            <!-- SBOM (Software Bill of Materials) au format CycloneDX : le parent Spring Boot configure
                  déjà ce plugin. Le fichier est produit dans target/classes/META-INF/sbom/application.cdx.json
                  et embarqué dans le jar. -->
             <plugin>

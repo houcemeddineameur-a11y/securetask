@@ -138,7 +138,7 @@ securetask/
 | Outil | Pourquoi | Où le trouver | Vérifier l'installation |
 |---|---|---|---|
 | **Git** (avec Git Bash sous Windows) | versionner le code et l'envoyer sur GitHub | git-scm.com | `git --version` |
-| **Java 25** (JDK Temurin) | compiler et lancer l'API | adoptium.net | `java -version` affiche 25 |
+| **Java 21** (JDK Temurin) | compiler et lancer l'API | adoptium.net | `java -version` affiche 21 |
 | **Maven 3.9** | construire le projet et lancer les tests | maven.apache.org (ou inclus dans IntelliJ) | `mvn -v` |
 | **Docker Desktop** | lancer les conteneurs | docker.com | `docker --version` puis `docker compose version` |
 | **VS Code** ou IntelliJ | lire et modifier le code | – | – |

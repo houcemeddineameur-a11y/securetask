@@ -6,7 +6,7 @@
 # =====================================================================
 
 # ---------- Étape 1 : compilation ----------
-FROM maven:3.9-eclipse-temurin-25 AS build
+FROM maven:3.9-eclipse-temurin-21 AS build
 WORKDIR /workspace
 
 # Copie du pom seul d'abord : les dépendances restent en cache tant que le pom ne change pas
@@ -19,7 +19,7 @@ RUN mvn -B -q package -DskipTests \
     && cp target/securetask-*.jar /workspace/app.jar
 
 # ---------- Étape 2 : image d'exécution ----------
-FROM eclipse-temurin:25-jre-alpine AS runtime
+FROM eclipse-temurin:21-jre-alpine AS runtime
 
 LABEL org.opencontainers.image.title="securetask" \
       org.opencontainers.image.description="SecureTask API - projet final DevSecOps"
