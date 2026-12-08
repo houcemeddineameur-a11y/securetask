@@ -6,7 +6,7 @@
 # =====================================================================
 
 # ---------- Étape 1 : compilation ----------
-FROM maven:3.9-eclipse-temurin-21 AS build
+FROM maven:3.10.0-eclipse-temurin-27 AS build
 WORKDIR /workspace
 
 # Copie du pom seul d'abord : les dépendances restent en cache tant que le pom ne change pas
